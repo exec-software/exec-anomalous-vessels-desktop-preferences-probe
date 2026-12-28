@@ -23,5 +23,5 @@ conversation-shared-probe = [
 ]
 
 [dependencies]
-anomalous-program-executor = { path = "../../crates/anomalous-program-executor", optional = true }
+anomalous-program-executor = { path = "../../crates/program-executor", optional = true }
 anomalous-program-flow.workspace = true
